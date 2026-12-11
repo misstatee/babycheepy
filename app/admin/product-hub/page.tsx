@@ -26,7 +26,7 @@ export default async function ProductHubPage({ searchParams }: { searchParams: P
       <header className="border-b border-[#e9e0db] bg-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4">
           <Link href="/" className="font-bold">Babycheepy</Link>
-          <span className="text-sm text-[#745e59]">{demo ? 'ข้อมูลทดสอบในเบราว์เซอร์' : 'ผู้ดูแลร้าน'}</span>
+          <Link href={'/admin/media-library' + (demo ? '?demo=1' : '')} className="font-semibold text-[#842e4a]">คลังสื่อ</Link>
         </div>
       </header>
       <ProductHub demo={demo} />
